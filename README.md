@@ -1,6 +1,6 @@
 # JM Blog
 
-SAP FICO 顾问 / AI 创业者 JM 的个人品牌博客。Astro 静态站，内容以中文为主：AI 实战、工具实测、独立开发方法论。兼作外链基地（文章中自然插入自有站点外链，如 https://ilovepdftoo.cn ）。
+SAP FICO 顾问 / AI 创业者 JM 的个人品牌博客。Astro 静态站，内容以中文为主：AI 实战、工具实测、独立开发方法论。兼作外链基地（文章中自然插入自有站点外链，如 https://www.ilovepdftoo.cn/ ）。
 
 ## 技术栈
 
@@ -46,7 +46,7 @@ tags: ["AI 实战", "SAP FICO"]
 
 - 内部链接一律使用站点根相对路径并带尾部斜杠，如 `[标签页](/tags/AI%20实战/)`、`[关于我](/about/)`，不要写完整域名，避免换域名后全站失效。
 - 外部链接建议显式加 `rel` 提示搜索引擎该链接的性质：
-  - 自有站点（如 PDF 工具站）：`[ilovepdftoo.cn](https://ilovepdftoo.cn)`，自然插入正文即可，这是正常外链 SEO 做法；
+  - 自有站点（如 PDF 工具站）：`[ilovepdftoo.cn](https://www.ilovepdftoo.cn/)`，自然插入正文即可，这是正常外链 SEO 做法；
   - 不背书的第三方链接：`[示例](https://example.com){rel="nofollow noopener"}`；
   - 站内已有同主题文章时优先互链（正文 + 文末"延伸阅读"），比堆外链更有价值。
 - 参考示例：`src/content/blog/consultant-indie-minimal-launch.md` 中的外链写法。

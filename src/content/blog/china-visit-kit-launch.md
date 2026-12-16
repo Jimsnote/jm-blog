@@ -5,7 +5,7 @@ description: 记录我的第二个独立站 chinavisitkit.com 上线：为什么
 tags: ["独立开发", "出海", "SEO", "AI 实战"]
 ---
 
-在[上一篇《最小可发布方法论》](/blog/consultant-indie-minimal-launch/)里，我提到过自己的 PDF 工具站 ilovepdftoo.cn。最近这段时间，我又把一个压了很久的想法上线了——面向来华外国游客的免费工具站 [China Visit Kit（chinavisitkit.com）](https://chinavisitkit.com/)。这篇文章既是项目存档，也想聊聊这次和做中文工具站不太一样的思考。
+在[上一篇《最小可发布方法论》](/blog/consultant-indie-minimal-launch/)里，我提到过自己的 PDF 工具站 [ilovepdftoo.cn](https://www.ilovepdftoo.cn/)。最近这段时间，我又把一个压了很久的想法上线了——面向来华外国游客的免费工具站 [China Visit Kit（chinavisitkit.com）](https://chinavisitkit.com/)。这篇文章既是项目存档，也想聊聊这次和做中文工具站不太一样的思考。
 
 ## 为什么做这个站
 
