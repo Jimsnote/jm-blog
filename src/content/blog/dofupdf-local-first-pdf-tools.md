@@ -5,7 +5,7 @@ description: 从中文 PDF 站到面向日本职场与经会计场景的纯本�
 tags: ["独立开发", "出海", "PDF", "WebAssembly"]
 ---
 
-之前在博客里复盘过我的第一个中文 PDF 工具站 [ilovepdftoo.cn](https://www.ilovepdftoo.cn/)，后来又试水了面向外国游客的英文出海站 [China Visit Kit](/blog/china-visit-kit-launch/)。最近我把这两条线的经验合到了一起，做了一个专门面向日本商务与机密文档场景的开源 PDF 工具站——**[DofuPDF](https://dofupdf.com/)**（名字和 Logo 都来自一块小豆腐）。
+之前在博客里复盘过我的第一个中文站 [免费在线 PDF / OFD / 报销工具站 iPDFToo](https://www.ilovepdftoo.cn)，后来又试水了面向外国游客的英文出海站 [China Visit Kit](/blog/china-visit-kit-launch/)。最近我把这两条线的经验合到了一起，做了一个专门面向日本商务与机密文档场景的开源 PDF 工具站——**[DofuPDF](https://dofupdf.com/)**（名字和 Logo 都来自一块小豆腐）。
 
 之所以已经做过 PDF 工具还要另起一个完全独立的站，源于日常做财务和企业咨询时反复遇到的一个矛盾体验：很多时候你只是想给合同加个密码、把几张请求书按电账法规范重命名，或者把报价单上的金额彻底涂黑，结果点开绝大多数在线 PDF 网站，第一步却是把整份机密文件**上传到陌生服务器**。
 
@@ -25,7 +25,7 @@ tags: ["独立开发", "出海", "PDF", "WebAssembly"]
 
 ## 为什么聚焦日本职场，只打磨 14 个精选工具
 
-之前做 [ilovepdftoo.cn](https://www.ilovepdftoo.cn/) 时，我沿着[《最小可发布方法论》](/blog/consultant-indie-minimal-launch/)从最基础的压缩和合并切入；这次切日本市场，我没有去做一个 30+ 功能的泛用大杂烩，而是盯着日本经会计（経理）、法务与行政申报里真正高频且敏感的环节，收束到了 **14 个精选工具**（完整清单见 [PDFツール一覧](https://dofupdf.com/tools/)）：
+之前做 [iPDFToo 中文 PDF 工具站](https://www.ilovepdftoo.cn) 时，我沿着[《最小可发布方法论》](/blog/consultant-indie-minimal-launch/)从最基础的压缩和合并切入，后面围绕国内财税和学术刚需补齐了[数电票 A4 合并打印](https://www.ilovepdftoo.cn/invoice-merge)、[OFD 电子发票转 PDF](https://www.ilovepdftoo.cn/ofd-to-pdf)、[报销盒子（混合发票智能报销整理）](https://www.ilovepdftoo.cn/expense-box)与[CAJ/KDH 转 PDF](https://www.ilovepdftoo.cn/caj-to-pdf)；这次切日本市场，我没有去做一个 30+ 功能的泛用大杂烩，而是盯着日本经会计（経理）、法务与行政申报里真正高频且敏感的环节，收束到了 **14 个精选工具**（完整清单见 [PDFツール一覧](https://dofupdf.com/tools/)）：
 
 ### 1. 加密保护与真正不可逆的「完全墨消し」
 

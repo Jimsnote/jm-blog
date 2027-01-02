@@ -5,7 +5,7 @@ description: 记录我的第二个独立站 chinavisitkit.com 上线：为什么
 tags: ["独立开发", "出海", "SEO", "AI 实战"]
 ---
 
-在[上一篇《最小可发布方法论》](/blog/consultant-indie-minimal-launch/)里，我提到过自己的 PDF 工具站 [ilovepdftoo.cn](https://www.ilovepdftoo.cn/)。最近这段时间，我又把一个压了很久的想法上线了——面向来华外国游客的免费工具站 [China Visit Kit（chinavisitkit.com）](https://chinavisitkit.com/)。这篇文章既是项目存档，也想聊聊这次和做中文工具站不太一样的思考。
+在[上一篇《最小可发布方法论》](/blog/consultant-indie-minimal-launch/)里，我提到过自己的 [免费在线 PDF / OFD 文档工具站 iPDFToo](https://www.ilovepdftoo.cn)。最近这段时间，我又把一个压了很久的想法上线了——面向来华外国游客的免费工具站 [China Visit Kit（chinavisitkit.com）](https://chinavisitkit.com/)。这篇文章既是项目存档，也想聊聊这次和做中文工具站不太一样的思考。
 
 ## 为什么做这个站
 
@@ -24,7 +24,7 @@ tags: ["独立开发", "出海", "SEO", "AI 实战"]
 
 ## 和做中文 PDF 站最大的不同：政策时效就是生命线
 
-ilovepdftoo.cn 的核心是文件处理能力，功能做好后维护成本相对平稳；但来华政策站不一样，免签名单、支付限额、入境卡填写规则随时可能变。如果文章里的数字是错的，SEO 排名越高，误导的人就越多。
+[iPDFToo（PDF 与电子发票处理工具）](https://www.ilovepdftoo.cn) 的核心是文件处理能力——像[发票合并打印](https://www.ilovepdftoo.cn/invoice-merge)、[OFD 转 PDF](https://www.ilovepdftoo.cn/ofd-to-pdf)和[CAJ 论文转 PDF](https://www.ilovepdftoo.cn/caj-to-pdf)这类确定性转档功能做好后维护成本相对平稳；但来华政策站不一样，免签名单、支付限额、入境卡填写规则随时可能变。如果文章里的数字是错的，SEO 排名越高，误导的人就越多。
 
 所以这次我给自己定了一条硬规矩：**凡是涉及规则的数字，必须带上核验日期，并链到官方来源**（国家移民管理局 NIA、中国签证申请服务中心、中国人民银行等）。比如 12 月 1 日免签延期生效当天，站点顶部的公告和查询逻辑就同步更新了。工具站做久了会发现，用户信任不是来自页面多花哨，而是来自他点进官网核对时发现「你说的跟官方一致」。
 

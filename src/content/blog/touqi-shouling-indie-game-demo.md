@@ -5,7 +5,7 @@ description: 记录我独立开发的第一人称中式民俗恐怖游戏《頭�
 tags: ["独立开发", "AI 实战", "独立游戏", "Godot"]
 ---
 
-之前在博客里记录的独立开发项目，都是偏实用的工具站——比如最早的 PDF 工具站 [ilovepdftoo.cn](https://www.ilovepdftoo.cn/) 和面向来华外国游客的 [China Visit Kit](/blog/china-visit-kit-launch/)。最近我换了个完全不同的方向，做了一款讲规矩的第一人称中式民俗恐怖游戏——**《頭七 · 守靈》（头七 · 守灵）**，并刚刚在 itch.io 上线了免费公开试玩版：[前往 itch.io 免费试玩《頭七 · 守靈》](https://qoqojoo.itch.io/touqi-demo)。
+之前在博客里记录的独立开发项目，都是偏实用的工具站——比如最早的 [免费 PDF/OFD 电子发票工具站 iPDFToo](https://www.ilovepdftoo.cn)（主打[电子发票合并打印](https://www.ilovepdftoo.cn/invoice-merge)和[智能报销整理](https://www.ilovepdftoo.cn/expense-box)等工具）和面向来华外国游客的 [China Visit Kit](/blog/china-visit-kit-launch/)。最近我换了个完全不同的方向，做了一款讲规矩的第一人称中式民俗恐怖游戏——**《頭七 · 守靈》（头七 · 守灵）**，并刚刚在 itch.io 上线了免费公开试玩版：[前往 itch.io 免费试玩《頭七 · 守靈》](https://qoqojoo.itch.io/touqi-demo)。
 
 发早期版本给朋友试玩时，他只回了我两句话：
 
@@ -76,7 +76,7 @@ tags: ["独立开发", "AI 实战", "独立游戏", "Godot"]
 
 最初找人试玩时，我是把 Windows 包打成 ZIP 直接发给朋友。随着开发推进，完整版其实已经做到了五更、三种结局，老宅里也多了一部旧电话和几件可以追查来历的旧物。
 
-后来我在 itch.io 注册了账号 **Qoqojoo**，把五更测试版放进了一个限制访问的页面。点完保存才反应过来：就算此刻正好有人在搜中式恐怖游戏，他也根本搜不到这个受限页面。这又让我想起之前在[《最小可发布方法论》](/blog/consultant-indie-minimal-launch/)里复盘做 [ilovepdftoo.cn](https://www.ilovepdftoo.cn/) 时的教训——**先切出能让人玩到并形成反馈的公开版本，比藏在本地继续堆内容重要得多**。
+后来我在 itch.io 注册了账号 **Qoqojoo**，把五更测试版放进了一个限制访问的页面。点完保存才反应过来：就算此刻正好有人在搜中式恐怖游戏，他也根本搜不到这个受限页面。这又让我想起之前在[《最小可发布方法论》](/blog/consultant-indie-minimal-launch/)里复盘做 [iPDFToo 在线文档工具站](https://www.ilovepdftoo.cn) 时的教训——**先切出能让人玩到并形成反馈的公开版本，比藏在本地继续堆内容重要得多**。
 
 于是有了第二个页面：完全公开、免费下载，流程收录到二更结束。选在二更收尾，是因为我希望每一位进老宅试玩的玩家，都能在离开前亲自碰到那道我从第一版网页小册子就惦记着的选择：
 

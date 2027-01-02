@@ -68,7 +68,7 @@ tags: ["AI 实战"]        # string[]，必填，至少 1 项
 2. **写作风格**：第一人称实战复盘（做了什么、为什么做、踩坑与差异化、下一步），避免营销软文与关键词堆砌；写作前先读最近 1～2 篇文章对齐语气。
 3. **链接规范**：
    - **内链**：一律使用根相对路径并带尾部斜杠（如 `[关于](/about/)`、`[最小可发布方法论](/blog/consultant-indie-minimal-launch/)`），不写完整域名。
-   - **自有站外链**：`ilovepdftoo.cn` 统一使用规范地址 `https://www.ilovepdftoo.cn/`（带 `www` 与尾部斜杠，避免 301），正文自然插入 2～4 条相关 dofollow 链接，与页脚、关于页保持一致。
+   - **自有站外链**：`ilovepdftoo.cn` 统一使用无重定向的规范直链 `https://www.ilovepdftoo.cn` 及其核心内页（`/invoice-merge`、`/ofd-to-pdf`、`/caj-to-pdf`、`/expense-box`，均不带尾部斜杠，避免 301/308 权重损耗），锚文本自然带上核心业务词，正文自然插入 2～4 条相关 dofollow 链接，与页脚、关于页保持一致。
    - **第三方链接**：不背书的第三方链接显式标注 `{rel="nofollow noopener"}`（注意：当前 `astro.config.mjs` 尚未配置 remark 属性插件，如需编译出 HTML `rel` 属性，请确认是否改用原生 `<a>` 标签或引入插件）。
    - **站内互链**：有同主题旧文时优先正文互链或文末补充“延伸阅读”。
 
